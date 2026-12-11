@@ -1,6 +1,6 @@
 \<div align="center">
 
-# Hi there, I'm Adarsha B M 👋
+# Hi there, I'm Adarsha B M 
 
 ### AI/ML Enthusiast | Python Developer | Software Developer
 
