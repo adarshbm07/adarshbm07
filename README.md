@@ -7,7 +7,7 @@
 Building intelligent applications and practical software solutions through technology.
 
 \<p>
-&#x20; \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
+&#x20; \<a href="[https://www.linkedin.com/](https://www.linkedin.com/in/adarsha-b-m-04678331a/)">
 &#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
 &#x20; \</a>
 &#x20; \<a href="[https://github.com/adarshbm07](https://github.com/adarshbm07)">
@@ -111,7 +111,7 @@ I enjoy exploring new technologies, solving problems, and developing practical a
 
 \<a href="[https://github.com/adarshbm07](https://github.com/adarshbm07)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
-\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+\<a href="[https://www.linkedin.com/](https://www.linkedin.com/in/adarsha-b-m-04678331a/)">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
 
 \</div>
 
